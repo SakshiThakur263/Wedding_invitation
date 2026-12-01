@@ -19,3 +19,4 @@ Thumbs.db
 
 # Personal wedding photos (kept local, excluded from Git)
 public/images/
+*.zip
