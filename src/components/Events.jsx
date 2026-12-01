@@ -27,7 +27,7 @@ export default function Events() {
           </h2>
           <SectionDivider className="mt-4" />
           <p className="mt-4 text-sm sm:text-base text-taupe">
-            Join us across three days of rituals, music, and warm togetherness.
+            Join us as we celebrate every sacred ritual, melody, and joyful evening together.
           </p>
         </div>
 
